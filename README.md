@@ -391,6 +391,7 @@
 - **[LLM-based Multi-Agent Reinforcement Learning: Current and Future Directions](https://api.semanticscholar.org/CorpusId:269921354)**
 - **[Collaborative Multi-Agent Test-Time Reinforcement Learning for Reasoning](https://huggingface.co/papers/2601.09667)**
 - **[Scaling Multiagent Systems with Process Rewards](https://huggingface.co/papers/2601.23228)**
+- **[ALSO: Adversarial Online Strategy Optimization for Social Agents](https://huggingface.co/papers/2605.15768)** [GitHub](https://github.com/Babylonehy/ALSO)
 
 ## Surveys
 
