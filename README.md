@@ -165,6 +165,7 @@
 - **[MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads](https://arxiv.org/abs/2610.40293)** [GitHub](https://github.com/ShengxuanQiu/MAServeBench)
 - **[Toward the Era of Agentic Embodied Intelligence](https://arxiv.org/abs/2611.09124)**
 - **[MIRIX-2.0: Multi-Agent Memory System](https://arxiv.org/abs/2611.12068)** [GitHub](https://github.com/Mirix-AI/MIRIX)
+- **[LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355)**
 
 ## Application-Specific Multi-Agent Systems
 
