@@ -138,6 +138,7 @@
 - **[AgentBaton: Efficient Model Collaboration in Agentic Tasks](https://arxiv.org/abs/2610.35959)**
 - **[Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration](https://arxiv.org/abs/2611.22275)**
 - **[Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](https://arxiv.org/abs/2611.32606)**
+- **[AdaptOrch: Task-Adaptive Multi-Agent Orchestration in the Era of LLM Performance Convergence](https://arxiv.org/abs/2602.16873)** [Project](https://adaptorch.com/research/) [GitHub](https://github.com/dmae97/Adaptorch-MCP)
 
 ## Multi-Agent Frameworks & Benchmarks
 
